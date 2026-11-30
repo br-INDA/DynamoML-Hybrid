@@ -1,0 +1,8 @@
+boto3
+nvidia-ml-py
+psutil
+pandas
+matplotlib
+streamlit
+simpy
+networkx

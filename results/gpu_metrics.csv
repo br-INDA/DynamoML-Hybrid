@@ -1,0 +1,6 @@
+timestamp,gpu_name,gpu_utilization_percent,memory_utilization_percent,memory_used_mb,memory_total_mb,temperature_celsius
+2026-11-30T22:29:06.059613,NVIDIA GeForce RTX 4050 Laptop GPU,0,0,221.0,6141.0,45
+2026-11-30T22:29:08.060564,NVIDIA GeForce RTX 4050 Laptop GPU,0,0,221.0,6141.0,45
+2026-11-30T22:29:10.061631,NVIDIA GeForce RTX 4050 Laptop GPU,0,0,221.0,6141.0,46
+2026-11-30T22:29:12.063658,NVIDIA GeForce RTX 4050 Laptop GPU,0,0,221.0,6141.0,46
+2026-11-30T22:29:14.064241,NVIDIA GeForce RTX 4050 Laptop GPU,0,0,221.0,6141.0,46

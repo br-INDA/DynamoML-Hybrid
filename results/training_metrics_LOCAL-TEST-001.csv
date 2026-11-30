@@ -1,0 +1,2 @@
+epoch,training_loss,test_accuracy_percent,epoch_time_seconds,peak_gpu_memory_mb
+1,0.1701,98.54,30.32,48.23
