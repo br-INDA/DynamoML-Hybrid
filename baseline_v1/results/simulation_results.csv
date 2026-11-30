@@ -1,0 +1,5 @@
+Algorithm,Total Jobs,Average Waiting Time,Average JCT,Average Inference JCT,Makespan,Throughput Jobs per Minute,Memory Utilization Percent,SLA Violations,SLA Violation Percent,Preemptions,Peak GPUs,GPU Seconds,Scale Out Events,Scale In Events
+FCFS,10,1.8,15.3,4.8,45,13.33,37.5,0,0.0,0,4,180,0,0
+Priority,10,1.5,15.0,4.2,45,13.33,37.5,0,0.0,0,4,180,0,0
+Integrated Fixed,10,0.0,13.5,3.0,41,14.63,41.16,0,0.0,0,4,164,0,0
+Integrated Elastic,10,0.0,13.5,3.0,41,14.63,66.83,0,0.0,0,4,101,3,3
